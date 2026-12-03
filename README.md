@@ -1,84 +1,65 @@
-<!DOCTYPE html>
-
 <h1 align="center">
-Hi, I'm Maxim. <img alt="Salute" src="https://github.com/cmadrid19/Mine/blob/main/assets/Hi.gif?raw=true" width="30px"/>
+  Hi, I'm Maxim <img src="assets/Hi.gif" alt="Waving hand" width="32px"/>
 </h1>
 
-#### I am into mobile application development! 📱
+<p align="center">
+  📱 Passionate about <b>mobile app development</b> — iOS, Android and cross-platform.
+</p>
 
-<table style="border-collapse:collapse;" border="1">
-  <tr>
-    <th colspan="2"> Languages</th>
-    <th>FrameWorks && Others</th>
-    <th>Tools</th>
-    <th>IDE's</th>
-  </tr>
-  <tr>
-    <td> <img align="left" alt="SWift" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/swift/swift.png"/> &nbsp;  Swift</td>
-    <td><img align="left" alt="HTML" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"/> &nbsp; HTML</td>
-     <td><img align="left" alt="SwiftUI" width="26px" src="https://developer.apple.com/assets/elements/icons/swiftui/swiftui-96x96_2x.png"/> &nbsp; SwiftUI</td>
-     <td><img align="left" alt="Firebase" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/firebase/firebase.png"/> &nbsp; Firebase</td>
-     <td><img align="left" alt="Visual Studio Code" width="26px" src="https://docs.microsoft.com/en-us/visualstudio/media/vs-ide-2019.svg?view=vs-2019"/> &nbsp; Visual Studio Code</td>
-  </tr>
-  <tr>
-    <td><img align="left" alt="Java" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png"/> &nbsp; Java</td>
-    <td><img align="left" alt="CSS" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"/> &nbsp; CSS</td>
-    <td>
-    <img align="left" alt="Vapor" width="26px" src="https://avatars.githubusercontent.com/u/17364220?s=200&v=4"/> &nbsp; Vapor</td>
-    <td><img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"/> &nbsp; Git / SVN</td>
-    <td><img align="left" alt="Android Studio" width="26px" src="https://is5-ssl.mzstatic.com/image/thumb/Purple124/v4/d0/88/2a/d0882a24-5851-8833-ec52-5e2792e7ac8a/Xcode-85-220-0-4-2x.png/1200x630bb.png"/>&nbsp; XCode</td>
-  </tr>
-  <tr>
-    <td><img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"/> &nbsp; JavaScript</td>
-    <td><img align="left" alt="JSON" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/json/json.png"/> &nbsp; JSON</td>
-    <td>
-    <img align="left" alt="Flutter" width="48px" src="https://raw.githubusercontent.com/flutter/website/master/src/_assets/image/flutter-lockup-bg.jpg"/> &nbsp; Flutter
-    </td>
-    <td></td>
-    <td><img align="left" alt="Android Studio" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/android/android.png"/> &nbsp;  Android Studio</td>
-  </tr>
-  <tr>
-    <td><img align="left" alt="Kotlin" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kotlin/kotlin.png"/> &nbsp; Kotlin</td>
-    <td><img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"/> &nbsp; MySQL</td>
-    <td>
-      <img align="left" alt="Symfony" width="26px" src="https://avatars.githubusercontent.com/u/143937?s=200&v=4"/> &nbsp; Symfony
-    <td>
-    </td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><img align="left" alt="Python" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"/> &nbsp; Python</td>
-    <td><img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png"/> &nbsp; SQL</td>
-    <td>
-    <img align="left" alt="Liferay" width="26px" src="https://avatars.githubusercontent.com/u/131436?s=200&v=4"/> &nbsp; Liferay
-    </td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><img align="left" alt="Dart" width="26px" src="https://avatars.githubusercontent.com/u/1609975?s=200&v=4"/> &nbsp;Dart</td>
-    <td><img align="left" alt="Php" width="26px" src="https://avatars.githubusercontent.com/u/25158?s=200&v=4"/> &nbsp;Php</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
-<br/>
+---
 
+## 🛠️ Tech stack
 
-GitHub Stats
+**Languages**
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=maximmacari&layout=compact)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
-#### I'm also interested in:
-- **Artificial intelligence & Machine learning**
-- **Accounting**
-- **Finance**
+**Mobile**
 
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-<br/>
+**Backend & Web**
 
+![Vapor](https://img.shields.io/badge/Vapor-0D0D0D?style=for-the-badge&logo=vapor&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
+![Liferay](https://img.shields.io/badge/Liferay-0B63CE?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+**Tools & IDEs**
 
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![SVN](https://img.shields.io/badge/SVN-809CC9?style=for-the-badge&logo=subversion&logoColor=white)
 
+---
 
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=maximmacari&theme=default"/>
+  <img height="165" alt="Most commit language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=maximmacari&theme=default"/>
+</p>
+
+<p align="center">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=maximmacari&hide_border=true"/>
+</p>
+
+---
+
+## 💡 Also interested in
+
+- 🤖 **Artificial Intelligence & Machine Learning**
+- 📒 **Accounting**
+- 💹 **Finance**
